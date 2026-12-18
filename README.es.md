@@ -2,7 +2,7 @@
 
 # <img src="./docs/readme/header-es.png" width="100%" alt="Banca Avenc — Laboratorio de ciberseguridad">
 
-<p align="center"><a href="https://banca-avenc-laboratorio.arnau-alemany-espert.workers.dev/"><strong>Abrir la demo ↗</strong></a> &nbsp; · &nbsp; <a href="./Guia-de-presentacion.pdf">Guía de presentación</a></p>
+<p align="center"><a href="https://banca-avenc-laboratorio.arnau-alemany-espert.workers.dev/"><strong>Abrir la demo ↗</strong></a></p>
 
 ## 01 · El proyecto
 
@@ -59,7 +59,3 @@ Para actualizar el proyecto original, autentícate con Wrangler, comprueba la cu
 | [data/](./data/) | Registros sintéticos, ejemplos de eventos y esquemas |
 | [scripts/](./scripts/) | Preparación de la demo local |
 | [docs/readme/](./docs/readme/) | Cabeceras de los README |
-
-## 07 · Proyecto relacionado
-
-[Zent-Web](https://github.com/ArnauAlemanyDev/Zent-Web) — catálogo de servicios adaptable a móvil para una consultora informática ficticia, también desarrollado por Arnau Alemany.

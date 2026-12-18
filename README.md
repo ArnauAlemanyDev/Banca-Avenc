@@ -2,11 +2,11 @@
 
 # <img src="./docs/readme/header-en.png" width="100%" alt="Banca Avenc — Cybersecurity lab">
 
-<p align="center"><a href="https://banca-avenc-laboratorio.arnau-alemany-espert.workers.dev/"><strong>Open the live demo ↗</strong></a> &nbsp; · &nbsp; <a href="./Guia-de-presentacion.pdf">Presentation guide (ES)</a></p>
+<p align="center"><a href="https://banca-avenc-laboratorio.arnau-alemany-espert.workers.dev/"><strong>Open the live demo ↗</strong></a></p>
 
 ## 01 · Overview
 
-Banca Avenc is a fictional banking site built for a cybersecurity course. Follow a simulated sign-in from the browser to the event log, then explore how password analysis and alias matching work on three synthetic profiles. The interface and presentation guide are in Spanish.
+Banca Avenc is a fictional banking site built for a cybersecurity course. Follow a simulated sign-in from the browser to the event log, then explore how password analysis and alias matching work on three synthetic profiles. The interface is in Spanish.
 
 ## 02 · Explore the lab
 
@@ -59,7 +59,3 @@ For the original project, authenticate with Wrangler, verify the account and run
 | [data/](./data/) | Synthetic records, example events and schemas |
 | [scripts/](./scripts/) | Local demo setup |
 | [docs/readme/](./docs/readme/) | README artwork |
-
-## 07 · Related project
-
-[Zent-Web](https://github.com/ArnauAlemanyDev/Zent-Web) — a responsive service catalogue for a fictional IT consultancy, also built by Arnau Alemany.
