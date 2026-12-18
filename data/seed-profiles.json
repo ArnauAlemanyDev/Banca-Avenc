@@ -1,0 +1,20 @@
+[
+  {
+    "id": "profile-001",
+    "displayName": "Marina Ros (perfil de laboratorio)",
+    "aliases": ["marina.ros", "mros_lab"],
+    "notes": "Perfil ficticio usado para demostrar correlaciones de nombre de usuario entre registros."
+  },
+  {
+    "id": "profile-002",
+    "displayName": "Jordi Vila (perfil de laboratorio)",
+    "aliases": ["jordi.vila", "jvila_test"],
+    "notes": "Perfil ficticio con contraseña débil deliberada, para el análisis PASS."
+  },
+  {
+    "id": "profile-003",
+    "displayName": "Paula Sanz (perfil de laboratorio)",
+    "aliases": ["paula.sanz", "psanz_lab"],
+    "notes": "Perfil ficticio con contraseña robusta, para contraste en el análisis PASS."
+  }
+]

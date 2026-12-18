@@ -1,0 +1,26 @@
+[
+  {
+    "id": "f3a9c1b2-0d4e-4a7f-8b2c-1e6a9d3f5001",
+    "username": "lab_marina.ros",
+    "password": "Terraneu#2026",
+    "createdAt": "2026-11-01T08:00:00.000Z",
+    "isSynthetic": true,
+    "profileRef": "profile-001"
+  },
+  {
+    "id": "a7e2d4f6-1b5c-4e9a-9d3b-2f7c8a4e6002",
+    "username": "lab_jordi.vila",
+    "password": "avenc1234",
+    "createdAt": "2026-11-01T08:05:00.000Z",
+    "isSynthetic": true,
+    "profileRef": "profile-002"
+  },
+  {
+    "id": "c9d5f7a1-3e8b-4c2d-8a1f-4b9e2d6c7003",
+    "username": "lab_paula.sanz",
+    "password": "P4ul4!Sanz_lab",
+    "createdAt": "2026-11-01T08:10:00.000Z",
+    "isSynthetic": true,
+    "profileRef": "profile-003"
+  }
+]

@@ -1,0 +1,100 @@
+@font-face {
+  font-family: Inter; src: url("../fonts/inter.woff2") format("woff2");
+  font-weight: 100 900; font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono"; src: url("../fonts/jetbrains-mono.woff2") format("woff2");
+  font-weight: 100 800; font-display: swap;
+}
+:root {
+  --ink:#14261f; --pine:#125542; --mint:#b6f4a7; --muted:#52645c;
+  --line:#d5dfd9; --paper:#f4f7f4; --mono:"JetBrains Mono",monospace;
+  font:16px/1.55 Inter,system-ui,sans-serif; color:var(--ink); background:var(--paper);
+  -webkit-font-smoothing:antialiased;
+}
+* {box-sizing:border-box}
+body,h1,h2,p,dl,dd {margin:0}
+[hidden] {display:none!important}
+h1,h2 {font-weight:620;letter-spacing:-.055em;line-height:1.07;text-wrap:balance}
+a {color:inherit;text-underline-offset:.24em}
+button,input {font:inherit}
+button {border:1px solid var(--line);border-radius:8px;padding:9px 15px;background:white;color:var(--ink);font-weight:560;cursor:pointer}
+button:disabled {cursor:wait;opacity:.65}
+button:hover:not(:disabled) {background:#e8f2e9;border-color:#94b4a1}
+:focus-visible {outline:3px solid #399c73;outline-offset:3px}
+.lab-banner,.mast__label,dt,th {font:500 .72rem/1.5 var(--mono);letter-spacing:.025em}
+.lab-banner {background:#0b211a;color:#def2e5;padding:10px 5%;text-align:center}
+.layout {display:grid;grid-template-columns:1.05fr 1fr;min-height:calc(100svh - 38px)}
+.hero,.saldo {position:relative;overflow:hidden;isolation:isolate;color:#f5fff7;background:linear-gradient(140deg,#10251e 8%,#174739 65%,#22684f)}
+.contours {position:absolute;z-index:-1;pointer-events:none;width:130%;height:90%;right:-37%;bottom:-45%;transform:rotate(-25deg);border-radius:50%;background:repeating-radial-gradient(ellipse at center,transparent 0 11px,#a0f1b266 12px,transparent 13px 18px);mask-image:linear-gradient(145deg,transparent 4%,black 45%,black 88%,transparent)}
+.hero {display:flex;flex-direction:column;padding:clamp(24px,4.7vw,80px)}
+.hero__top,.mast,.brand,.logo,.cabecera {display:flex;align-items:center;gap:12px}
+.hero__top,.mast,.cabecera {justify-content:space-between}
+.brand,.logo {font-weight:650;font-size:1.28rem;letter-spacing:-.055em;text-decoration:none}
+.logo__mark {background:#b6f4a7;color:#173c2e;border-radius:8px;padding:4px;flex:none}
+.hero__nav a {font-size:.875rem}
+.hero__copy {margin:auto 0;padding:72px 0 110px}
+.hero__copy h1 {font-size:clamp(3.5rem,6.6vw,7.3rem);line-height:.98}
+.hero__copy em {font-style:normal;color:var(--mint)}
+.hero__copy p {color:#d7e9dd;max-width:34ch;margin-top:24px}
+.access {align-self:center;padding:clamp(28px,5.5vw,86px)}
+.access__card,.access__help {max-width:430px;margin:auto}
+.access h2 {font-size:clamp(2rem,3.2vw,3.4rem)}
+.access__hint {color:var(--muted);margin:14px 0 16px}
+
+.field {margin-bottom:15px}
+label {display:block;font-weight:600;font-size:.92rem;margin-bottom:6px}
+input {width:100%;border:1px solid #aebeb5;border-radius:8px;background:#fff;color:var(--ink);padding:11px 14px}
+#dni {font-family:var(--mono)}
+.field__password {position:relative}
+.field__password input {padding-right:84px}
+.field__toggle {position:absolute;right:4px;top:4px;bottom:4px;border:0;background:transparent;color:var(--pine)}
+.field__error {margin-top:5px;color:#963619;font-size:.875rem}
+.btn-primary,#acceso button {width:100%;background:var(--pine);color:white;border-color:transparent;padding:13px 18px}
+.btn-primary:hover:not(:disabled),#acceso button:hover:not(:disabled) {background:#0d4435}
+.access__help {margin-top:22px;border-top:1px solid var(--line);padding-top:15px}
+.access a {font-size:.875rem;color:var(--pine)}
+#form-status:not(:empty) {margin-top:12px;padding:12px 14px;background:#e4efe5;border-left:3px solid var(--pine)}
+.mast {background:#11281f;color:#f1fff5;padding:15px max(5vw,calc((100vw - 1140px)/2));flex-wrap:wrap}
+.mast__label {color:#c4dfcd}
+.admin main,.cuenta main {width:min(92%,1140px);margin:0 auto;padding:clamp(32px,5vw,70px) 0}
+.admin h1,.cabecera h1 {font-size:clamp(2.2rem,4.5vw,4.5rem)}
+.admin h2,.cuenta h2 {font-size:clamp(1.45rem,2.4vw,2.15rem);margin:36px 0 16px}
+#acceso {max-width:440px;margin:26px 0;padding:28px;background:white;border:1px solid var(--line);border-radius:15px}
+#acceso button {margin-top:15px}
+#estado,#estado-eventos,#estado-osint {color:var(--muted);margin:10px 0;font-size:.92rem}
+#salir {float:right}
+.sections-nav {display:flex;gap:16px;flex-wrap:wrap;padding:10px 0;font-size:.9rem;color:var(--pine)}
+dl {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+dl div,.table-scroll,#detalle {background:white;border:1px solid var(--line);border-radius:14px}
+dl div {padding:22px}
+dl div:first-child {background:#173e30;color:white}
+dt,th {text-transform:uppercase}
+dd {font-size:clamp(2rem,4vw,3.5rem);letter-spacing:-.06em;line-height:1.15;font-weight:590;font-variant-numeric:tabular-nums;margin-top:12px}
+.table-scroll {overflow:auto}
+table {border-collapse:collapse;width:100%;text-align:left;font-size:.88rem}
+th,td {padding:13px 16px;border-bottom:1px solid var(--line)}
+th {color:var(--muted);background:#edf3ee}
+tr:last-child td {border-bottom:0}
+tbody tr:hover {background:#f4f8f4}
+#eventos td:nth-child(3),#registros td:nth-child(2),pre {font-family:var(--mono);font-size:.82rem}
+td button {white-space:nowrap;font-size:.85rem}
+#detalle {padding:24px;margin-top:22px}
+#detalle h2 {margin-top:0}
+pre {white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:740px) {
+  .layout {display:block}.hero__copy {padding:32px 0 15px}.hero__copy h1 {font-size:3rem}
+  .hero__copy p {max-width:28ch;margin-top:12px}.hero .contours {right:-72%}
+  .access {padding:28px 20px}.mast__label {font-size:.65rem}
+  dl {grid-template-columns:1fr;gap:8px}dl div {display:flex;align-items:center;justify-content:space-between;padding:12px 18px}dd {margin:0}
+  #salir {float:none}.sections-nav {gap:12px}
+}
+
+.demo-fields {margin-top:22px}
+.demo-tools {display:none;align-items:baseline;gap:14px;flex-wrap:wrap;margin:-4px 0 16px}
+.demo-fields:focus-within .demo-tools {display:flex}
+.demo-tools #rellenar-demo {padding:4px 0;border:0;background:transparent;color:var(--pine);font-size:.84rem;text-decoration:underline;text-underline-offset:.22em}
+.demo-tools details {flex:1;min-width:9rem;font-size:.86rem;color:var(--muted)}
+.demo-tools summary {cursor:pointer;padding:7px 0;width:fit-content}
+.demo-tools details[open] {flex-basis:100%}
+.demo-tools .access__hint {margin:4px 0;padding-left:12px;border-left:2px solid var(--line);max-width:48ch}

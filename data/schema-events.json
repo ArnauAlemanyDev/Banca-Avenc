@@ -1,0 +1,29 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Evento de simulación (EVENTS_KV)",
+  "description": "Registro de telemetría de la simulación. NUNCA contiene usuario ni contraseña introducidos en el formulario.",
+  "type": "object",
+  "required": ["id", "type", "timestamp"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "UUID v4, generado por el Worker al recibir el evento. Es también la clave en KV."
+    },
+    "type": {
+      "type": "string",
+      "enum": ["login_attempt", "password_recovery_click", "help_click", "page_view"],
+      "description": "Tipo de interacción registrada en el frontend."
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Fecha y hora ISO 8601, generada en el cliente al disparar el evento."
+    },
+    "meta": {
+      "type": "object",
+      "description": "Metadatos no sensibles adicionales (p. ej. viewport, referrer). Nunca campos 'usuario' o 'password'.",
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": false
+}

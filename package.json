@@ -1,0 +1,9 @@
+{
+  "name": "banca-avenc",
+  "private": true,
+  "scripts": {
+    "prestart": "node scripts/preparar-demo.cjs && cd worker && npx --yes wrangler@4.176.0 kv bulk put .wrangler/demo-seed.json --binding CREDENTIALS_KV --local --config wrangler.toml",
+    "start": "cd worker && npx --yes wrangler@4.176.0 dev --config wrangler.toml",
+    "deploy": "cd worker && npx --yes wrangler@4.176.0 deploy --config wrangler.toml"
+  }
+}

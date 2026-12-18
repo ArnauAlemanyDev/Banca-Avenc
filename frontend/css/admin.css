@@ -1,0 +1,50 @@
+#admin-workspace {--content-width:min(calc(100% - clamp(32px, 7vw, 128px)), 1480px)}
+#admin-workspace main,.admin-header-inner {width:var(--content-width);margin-inline:auto}
+#admin-workspace .mast {display:block;padding:15px 0}
+.admin-header-inner {display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap}
+.admin-header-inner .brand {margin-right:auto}
+#salir {float:none;color:#edf8ef;background:#173c30;border-color:#789787}
+#salir:hover {background:#294f3e}
+#panel {margin-top:24px}
+@media(max-width:600px){
+  .admin-header-inner .mast__label {order:1;flex-basis:100%}
+}
+.panel-content {min-width:0}
+.panel-content>h2 {margin:0 0 15px}
+.data-card {margin-top:22px;background:white;border:1px solid var(--line);border-radius:16px;padding:clamp(15px,2vw,26px)}
+.data-card h2 {font-size:clamp(1.3rem,2vw,1.75rem);margin:0 0 16px;scroll-margin-top:14px}
+.table-scroll {border-radius:8px}
+th {font-size:.68rem}
+td button {padding:5px 9px;color:var(--pine)}
+#eventos td:nth-child(2) {color:var(--pine);font-family:var(--mono)}
+#contenido-detalle {background:#142c23;color:#d4efd9;padding:18px;border-radius:8px;line-height:1.7}
+@media(min-width:781px){.data-card:has(#actividad) {display:grid;grid-template-columns:1fr auto;align-items:baseline}.data-card:has(#actividad) .table-scroll,.data-card:has(#actividad) p {grid-column:1/-1}}
+
+#admin-entry main {width:100%;margin:0;padding:0}
+#admin-entry .hero {min-width:0}
+#admin-entry .hero h1 {font-size:clamp(2.4rem,5.25vw,6.2rem)}
+#admin-entry .access h2 {margin:0;font-size:clamp(1.9rem,3vw,3rem)}
+#admin-entry #acceso {margin:24px 0 0;padding:0;background:transparent;border:0}
+#admin-entry #estado:empty {margin:0}
+#panel-status {font-size:.92rem;color:var(--muted);margin:10px 0}
+
+.panel-heading,.panel-content .users-metric {
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  color:#f5fff7;
+  background:linear-gradient(115deg,#102b22,#194f3e);
+}
+.panel-heading {padding:clamp(22px,4vw,48px);border-radius:16px}
+.panel-content .users-metric dd {color:var(--mint)}
+.panel-heading .contours,.users-metric .contours {
+  width:78%;
+  height:340%;
+  right:-18%;
+  bottom:-255%;
+  opacity:.64;
+}
+.panel-heading h1 {font-size:clamp(1.7rem,4vw,3.8rem)}
+.panel-heading h1 span {color:var(--mint)}
+.panel-heading #panel-status {color:#dae9df;margin:10px 0 0}
+.panel-heading #panel-status:empty {margin:0}

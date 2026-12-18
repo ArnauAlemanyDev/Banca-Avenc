@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banca Avenc · Acceso a Banca Online</title>
+<link rel="stylesheet" href="css/style.css?v=7">
+</head>
+<body>
+
+  <div class="lab-banner" role="note">
+    Entorno de laboratorio · Los datos del formulario permanecen en el navegador.
+  </div>
+
+  <main class="layout">
+
+    <!-- Panel hero: marca ficticia -->
+    <section class="hero" aria-label="Presentación de Banca Avenc">
+      <header class="hero__top">
+        <a class="logo" href="#" aria-label="Banca Avenc, inicio">
+          <svg class="logo__mark" width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+            <path d="M4 26L12 10L17 20L22 8L30 26" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+          </svg>
+          <span class="logo__word">Banca Avenc</span>
+        </a>
+        <nav class="hero__nav" aria-label="Navegación principal">
+          
+          
+          <a href="#" data-event="help_click">Ayuda</a>
+        </nav>
+      </header>
+
+      <div class="contours" aria-hidden="true"></div>
+
+      <div class="hero__copy">
+        <h1>Laboratorio<br><em>de acceso.</em></h1>
+        <p>Explora cómo se registra una interacción en un simulador de banca digital.</p>
+      </div>
+
+      
+    </section>
+
+    <!-- Panel de acceso -->
+    <section class="access" aria-label="Acceso a Banca Online">
+      <div class="access__card">
+        <h2>Acceso de prueba</h2>
+        
+
+        <form id="login-form" novalidate autocomplete="off">
+          <div class="demo-fields">
+          <div class="field">
+            <label for="dni">DNI de prueba</label>
+            <input type="text" id="dni" pattern="[0-9]{8}[A-Za-z]" aria-describedby="dni-error" placeholder="12345678Z" spellcheck="false" autocomplete="off" inputmode="text" required>
+            <p class="field__error" id="dni-error" role="alert" hidden>Introduce un DNI de prueba.</p>
+          </div>
+
+          <div class="field">
+            <label for="password">Contraseña</label>
+            <div class="field__password">
+              <input type="password" id="password" readonly pattern="clave_de_prueba" autocomplete="off" required>
+              <button type="button" class="field__toggle" id="toggle-password" aria-pressed="false" aria-label="Mostrar contraseña">Ver</button>
+            </div>
+            <p class="field__error" id="password-error" role="alert" hidden>Carga la clave de prueba.</p>
+          </div>
+          <div class="demo-tools">
+            <button type="button" id="rellenar-demo">Usar datos de prueba</button>
+            <details><summary>Cómo funciona</summary>
+              <p class="access__hint">Pulsa «Usar datos de prueba» para cargar la clave ficticia. Puedes editar el DNI de ejemplo (12345678Z) para probar la validación.</p>
+            </details>
+          </div>
+          </div>
+
+          <div class="field field--row">
+            
+            <a href="#" class="link-muted" data-event="password_recovery_click">¿Olvidaste tu contraseña?</a>
+          </div>
+
+          <button type="submit" class="btn-primary">Simular acceso</button>
+
+          <p class="access__status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        
+
+        
+      </div>
+
+      <nav class="access__help" aria-label="Enlaces de ayuda">
+        <a href="#" data-event="help_click">Centro de ayuda</a>
+        
+        
+      </nav>
+    </section>
+
+  </main>
+
+  <script src="js/events.js?v=7"></script>
+  <script src="js/ui.js?v=7"></script>
+</body>
+</html>

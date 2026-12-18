@@ -1,0 +1,22 @@
+name = "banca-avenc-laboratorio"
+main = "index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[assets]
+directory = "../frontend"
+run_worker_first = ["/api/*"]
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
+
+[[kv_namespaces]]
+binding = "EVENTS_KV"
+id = "8962ff7d865d4e45a750219a3bd5a53c"
+
+[[kv_namespaces]]
+binding = "CREDENTIALS_KV"
+id = "b4818cf37a6b41dba0528d67557cc19b"
+
+[[kv_namespaces]]
+binding = "SESSIONS_KV"
+id = "4805297cc07e4866b7064edf64768960"

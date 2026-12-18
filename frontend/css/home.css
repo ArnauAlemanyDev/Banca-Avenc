@@ -1,0 +1,33 @@
+.cuenta {--account-width:min(calc(100% - clamp(32px, 7vw, 128px)), 1480px)}
+.cuenta .mast {display:block;padding:15px 0}
+.cuenta main,.account-header-inner {width:var(--account-width);max-width:none;margin-inline:auto}
+.account-header-inner {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 18px}
+.cabecera {flex-wrap:wrap}
+.cabecera + p {margin:12px 0 28px;color:var(--muted)}
+.saldo {border-radius:18px;padding:clamp(26px,4vw,52px)}
+.saldo .contours {right:-58%;bottom:-65%;height:220%;width:115%}
+.cuenta .saldo h2 {margin:0;color:#d4ead9;font:500 .78rem var(--mono);text-transform:uppercase;letter-spacing:.07em}
+.saldo p {font-size:clamp(3rem,7vw,6rem);font-weight:560;letter-spacing:-.075em;line-height:1.24;margin-top:14px;font-variant-numeric:tabular-nums}
+.saldo p span {color:var(--mint);font-size:.66em}
+.movimientos {padding:0;list-style:none;background:white;border:1px solid var(--line);border-radius:14px}
+.movimientos li {display:flex;align-items:center;justify-content:space-between;gap:12px;padding:19px 24px}
+.movimientos li+li {border-top:1px solid var(--line)}
+.movimientos small {display:block;color:var(--muted);margin-top:3px}
+.movimientos strong {font:550 .98rem var(--mono);white-space:nowrap}
+.movimientos li:nth-child(2) strong {color:var(--pine)}
+
+.account-grid {display:grid;grid-template-columns:1fr 1.12fr;gap:20px;align-items:stretch}
+.account-grid .saldo {padding:clamp(24px,3vw,40px);display:flex;flex-direction:column}
+.saldo p {font-size:clamp(3rem,5vw,4.5rem);white-space:nowrap;margin-bottom:44px}
+.balance-summary {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:auto;padding-top:16px;border-top:1px solid #ffffff50}
+.balance-summary div {display:block;background:transparent;color:inherit;border:0;padding:0}
+.balance-summary dt {color:#dcf2e3;font-size:.68rem}
+.balance-summary dd {font:500 1rem var(--mono);letter-spacing:0;margin:6px 0 0}
+.activity-card {background:white;border:1px solid var(--line);border-radius:18px;padding:24px}
+.activity-card h2 {margin:0 0 16px;font-size:1.55rem}
+.activity-card .movimientos {margin:0;border:0}
+.activity-card li {padding:15px 0}
+.movimientos li>div {flex:1}
+.movimientos li::before {content:"↗";display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:10px;background:var(--paper);color:var(--muted)}
+.movimientos li:nth-child(2)::before {content:"↙";background:#e2f4e3;color:var(--pine)}
+@media(max-width:780px){.account-grid {grid-template-columns:1fr}.activity-card {padding:20px}}

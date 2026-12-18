@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Administración · Banca Avenc</title>
+  <link rel="stylesheet" href="../css/style.css?v=7">
+  <link rel="stylesheet" href="../css/admin.css?v=8">
+  <script src="./panel.js?v=7" defer></script>
+</head>
+<body class="admin">
+  <div id="admin-entry">
+    <div class="lab-banner">Banca Avenc · Laboratorio de ciberseguridad</div>
+    <main class="layout">
+      <section class="hero" aria-labelledby="entry-title">
+        <header class="hero__top"><span class="brand"><svg class="logo__mark" width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+            <path d="M4 26L12 10L17 20L22 8L30 26" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+          </svg><strong>Banca Avenc</strong></span></header>
+        <div class="contours" aria-hidden="true"></div>
+        <div class="hero__copy">
+          <h1 id="entry-title">Panel de<br><em>administración.</em></h1>
+          <p>Consulta los eventos de la simulación y analiza los registros del laboratorio.</p>
+        </div>
+      </section>
+      <section class="access" aria-labelledby="entry-form-title">
+        <div class="access__card">
+          <h2 id="entry-form-title">Acceso de administración</h2>
+          <form id="acceso">
+            <label for="clave">Contraseña de administrador</label>
+            <input id="clave" type="password" autocomplete="current-password" required>
+            <button type="submit">Entrar al panel</button>
+          </form>
+          <p id="estado" role="status"></p>
+          <nav class="access__help"><a href="../index.html">Volver al simulador</a></nav>
+        </div>
+      </section>
+    </main>
+  </div>
+  <div id="admin-workspace" hidden>
+  <header class="mast"><div class="admin-header-inner"><span class="brand"><svg class="logo__mark" width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+            <path d="M4 26L12 10L17 20L22 8L30 26" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+          </svg><strong>Banca Avenc</strong></span><span class="mast__label">Laboratorio de ciberseguridad</span><button id="salir" type="button">Cerrar sesión</button></div></header>
+  <main>
+    <header class="panel-heading">
+      <div class="contours" aria-hidden="true"></div>
+      <h1 tabindex="-1" id="workspace-title">Panel de <span>administración</span></h1>
+      <p id="panel-status" role="status"></p>
+    </header>
+    <section id="panel" hidden>
+      <div class="panel-content">
+      <h2 id="resumen">Resumen</h2>
+      <dl>
+        <div class="users-metric"><dt>Usuarios ficticios<span class="contours" aria-hidden="true"></span></dt>
+        <dd id="total-usuarios">—</dd></div>
+
+        <div><dt>Visitas</dt>
+        <dd id="total-visitas">—</dd></div>
+
+        <div><dt>Intentos de acceso simulados</dt>
+        <dd id="total-intentos">—</dd></div>
+      </dl>
+      <section class="data-card" aria-labelledby="usuarios"><h2 id="usuarios">Registros sintéticos</h2>
+      <div class="table-scroll"><table>
+        <thead>
+  <tr>
+    <th scope="col">Usuario ficticio</th>
+    <th scope="col">Identificador</th>
+    <th scope="col">Detalle</th>
+    <th scope="col">Análisis PASS</th>
+  </tr>
+</thead>
+        <tbody id="registros"></tbody>
+      </table></div></section>
+      <section class="data-card" aria-labelledby="actividad"><h2 id="actividad">Eventos de la simulación</h2>
+      <button id="actualizar-eventos" type="button">Actualizar eventos</button>
+      <p id="estado-eventos" role="status"></p>
+      <div class="table-scroll"><table>
+        <thead>
+          <tr>
+            <th scope="col">Fecha y hora</th>
+            <th scope="col">Tipo</th>
+            <th scope="col">Identificador</th>
+          <th scope="col">Detalle</th></tr>
+        </thead>
+        <tbody id="eventos"></tbody>
+      </table></div></section>
+      <section class="data-card" aria-labelledby="osint"><h2 id="osint">Correlaciones OSINT simuladas</h2>
+      <p id="estado-osint" role="status"></p>
+      <div class="table-scroll"><table>
+        <thead>
+          <tr>
+            <th scope="col">Usuario ficticio</th>
+            <th scope="col">Perfil de laboratorio</th>
+            <th scope="col">Alias coincidente</th>
+            <th scope="col">Coincidencia</th>
+          </tr>
+        </thead>
+        <tbody id="correlaciones"></tbody>
+      </table></div></section>
+      <section id="detalle" hidden>
+        <h2 id="titulo-detalle">Detalle JSON</h2>
+        <pre id="contenido-detalle"></pre>
+        <button id="cerrar-detalle" type="button">Cerrar detalle</button>
+      </section>
+      </div>
+    </section>
+  </main>
+  </div>
+</body>
+</html>
